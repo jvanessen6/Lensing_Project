@@ -1,0 +1,35 @@
+## primary parameters
+omega     0.300000
+lambda	  0.700000
+weos	  -1.000000
+hubble	  0.700000
+prefix	  updated_2_source_3665_3701
+xmin	  -10.01688552
+ymin	  -10.01688552
+xmax	  10.01688552
+ymax	  10.01688552
+pix_poi   3.000000
+maxlev	  5
+
+## num of lenses, extended sources, point sources
+startup 2 0 1
+lens sie 0.27326 570 0 0 0.42 3.87 0 0
+lens sie 0.27326 570 0.71662 3.26462 0.64 82.86 0 0
+point 6.775 0 0 
+end_startup
+
+start_setopt
+0 0 0 0 0 0 0 0
+1 1 1 1 0 0 0 0
+0 1 1
+end_setopt
+
+## execute commands
+start_command
+
+readobs_point /Users/jvanessen/Fan_Research/Fan_Lens_Project/glafic_models/dat_source_files/source_3665_3701.dat
+readobs /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_636_cutout.fits
+readnoise /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_636_cutout.fits
+optimize
+
+quit

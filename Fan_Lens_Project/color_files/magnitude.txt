@@ -1,0 +1,83 @@
+Lens 1:
+    F115W -
+        id = 1065
+        X_Image = 2471.28
+        Y_Image = 2595.48
+        RA = 34.69241
+        DEC = 0.12834
+        MAG_AUTO = 17.6318
+    F200W -
+        id = 1660
+        X_Image = 2243.47
+        Y_Image = 2855.16
+        RA = 34.69241
+        DEC = 0.12834
+        MAG_AUTO = 16.9379
+    F356W -
+        id = 1433
+        X_Image = 2396.6
+        Y_Image = 2514.59
+        RA = 34.69241
+        DEC = 0.12834
+        MAG_AUTO = 17.7739
+
+Lens 2:
+    F356W -
+        id = 3239
+        X_Image = 2418.44
+        Y_Image = 2617.91
+        RA = 34.6916
+        DEC = 0.1279
+        MAG_AUTO = 20.3818 
+
+Background 1:
+    F115W -
+        id = 1528
+        MAG_AUTO = 27.3553
+    F200W -
+        id = 2462
+        MAG_AUTO = 28.4012
+    F356W -
+        id = 2227
+        MAG_AUTO = 26.8296
+    F115W - F200W = -1.0459
+    F200W - F356W = 1.5716
+
+Background 2:
+    F115W -
+        id = 2000
+        MAG_AUTO = 27.6896
+    F200W -
+        id = 3276
+        MAG_AUTO = 27.7332
+    F356W -
+        id = 3211
+        MAG_AUTO = 26.8796
+    F115W - F200W = -0.0436
+    F200W - F356W = 0.8536
+
+Background 3:
+    F115W -
+        id = 2219
+        MAG_AUTO = 27.7263
+    F200W -
+        id = 3590
+        MAG_AUTO = 27.181
+    F356W -
+        id = 3665
+        MAG_AUTO = 25.7501
+    F115W - F200W = 0.5453
+    F200W - F356W = 1.4309
+
+Background 4:
+    F115W -
+        id = 2219
+        MAG_AUTO = 27.7263
+    F200W -
+        id = 3625
+        MAG_AUTO = 26.69
+    F356W -
+        id = 3701
+        MAG_AUTO = 25.1527
+    F115W - F200W = 1.0363
+    F200W - F356W = 1.5373

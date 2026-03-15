@@ -1,0 +1,45 @@
+## primary parameters
+omega     0.300000
+lambda	  0.700000
+weos	  -1.000000
+hubble	  0.700000
+prefix	  2_lens_model_3665_3701_2
+xmin	  -10.01688552
+ymin	  -10.01688552
+xmax	  10.01688552
+ymax	  10.01688552
+pix_poi   10.000000
+pix_ext   0.03149964
+psfconv_size 1
+maxlev	  5
+
+## num of lenses, extended sources, point sources
+startup 2 0 1
+lens sie 0.27326 299.7176 0 0 0.42 3.87 1.3983 0
+lens sie 1.2055 500 0.3053 2.2462 0.6988 70.2039 0.0593 0
+##lens sers 1.2055 60.5723 0.3053 2.2462 0.6988 70.2039 0.0593 1.0418
+##lens sers 0.4 44.4153 0.6701 3.2360 0.81595 227.8684 0.1102 1.1631
+point 6.775 0 0
+end_startup
+
+start_setopt
+0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 1
+end_setopt
+
+## execute commands
+start_command
+
+readobs_point /Users/jvanessen/Fan_Research/Fan_Lens_Project/glafic_models/dat_source_files/source_3665_3701.dat
+readobs /Users/jvanessen/Fan_Research/3665_3701_masked_image.fits
+##readobs /Users/jvanessen/Fan_Research/3701_masked_image.fits
+##readobs /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_636_cutout.fits
+readpsf /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/PSF_101_cutout.fits
+readnoise /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_636_cutout.fits
+optimize
+
+writeimageall
+writeimageall_ori
+
+quit
