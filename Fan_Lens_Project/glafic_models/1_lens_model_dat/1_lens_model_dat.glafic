@@ -3,7 +3,7 @@ omega     0.300000
 lambda	  0.700000
 weos	  -1.000000
 hubble	  0.700000
-prefix	  1_lens_model_dat_3211_3665_3701
+prefix	  1_lens_model_dat_2227_3211_3665_3701
 xmin	  -10.01688552
 ymin	  -10.01688552
 xmax	  10.01688552
@@ -29,12 +29,13 @@ end_setopt
 ## execute commands
 start_command
 
-point_flux /Users/jvanessen/Fan_Research/Fan_Lens_Project/glafic_models/dat_source_files/source_flux.dat
-readobs_point /Users/jvanessen/Fan_Research/Fan_Lens_Project/glafic_models/dat_source_files/source_3211_3665_3701.dat
-#readobs /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_636_cutout.fits
-readpsf /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/PSF_101_cutout.fits
-readnoise /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_636_cutout.fits
+point_flux /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/glafic_models/dat_source_files/source_flux.dat
+readobs_point /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/glafic_models/dat_source_files/source_2227_3211_3665_3701.dat
+readpsf /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/PSF_101_cutout.fits
+readnoise /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_636_cutout.fits
+
 optimize
+findimg 1
 
 writeimageall
 writeimageall_ori

@@ -27,9 +27,9 @@ end_setopt
 ## execute commands
 start_command
 
-readobs_point /Users/jvanessen/Fan_Research/Fan_Lens_Project/glafic_models/dat_source_files/source_3665_3701.dat
-readobs /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_636_cutout.fits
-readnoise /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_636_cutout.fits
+readobs_point /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/glafic_models/dat_source_files/source_3665_3701.dat
+readobs /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_636_cutout.fits
+readnoise /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_636_cutout.fits
 optimize
 
 quit
