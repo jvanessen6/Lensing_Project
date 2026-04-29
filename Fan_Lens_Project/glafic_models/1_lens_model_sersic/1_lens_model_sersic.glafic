@@ -28,7 +28,7 @@ end_setopt
 start_command
 
 
-readobs_extend /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_636_float_cutout.fits /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/masks/3211_3665_3701_mask.fits
+readobs_extend /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_636_float_cutout.fits /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/masks/3211_3665_3701_mask.fits
 readobs /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_636_cutout.fits
 readpsf /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/PSF_101_cutout.fits
 readnoise /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_636_cutout.fits
