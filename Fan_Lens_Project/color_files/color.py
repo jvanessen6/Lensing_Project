@@ -3,10 +3,10 @@ import astropy.units as u
 from astropy.coordinates import SkyCoord
 
 # Catalog file names
-F356w_catalog_file = "/Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/F356W/jw02078-o002_t003_nircam_clear-f356w_i2d_bsub_gaia_sexcat.fits"
-F356w_subcatalog_file = "/Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/F356W/bkg_image_cands_F356W.fits"
-F200w_catalog_file = "/Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/F200W/jw02078-o002_t003_nircam_clear-f200w_i2d_bsub_gaia_sexcat.fits"
-F115w_catalog_file = "/Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/F115W/jw02078-o002_t003_nircam_clear-f115w_i2d_bsub_gaia_sexcat.fits"
+F356w_catalog_file = "/Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/F356W/jw02078-o002_t003_nircam_clear-f356w_i2d_bsub_gaia_sexcat.fits"
+F356w_subcatalog_file = "/Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/F356W/bkg_image_cands_F356W.fits"
+F200w_catalog_file = "/Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/F200W/jw02078-o002_t003_nircam_clear-f200w_i2d_bsub_gaia_sexcat.fits"
+F115w_catalog_file = "/Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/F115W/jw02078-o002_t003_nircam_clear-f115w_i2d_bsub_gaia_sexcat.fits"
 
 # Opening catalog files
 F356w_catalog = fits.open(F356w_catalog_file)

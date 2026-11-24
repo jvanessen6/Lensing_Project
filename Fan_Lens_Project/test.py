@@ -4,7 +4,7 @@ from os import path
 
 import glafic
 
-fits_image_jw02078 = "/Users/jvanessen/Fan_Research/Fan_Lens_Project/jw02078-o002_t003_nircam_clear-f356w_i2d_bsub_gaia.fits"
+fits_image_jw02078 = "/Users/jvanessen/Fan_Research.git/Fan_Lens_Project/jw02078-o002_t003_nircam_clear-f356w_i2d_bsub_gaia.fits"
 
 hdul = fits.open(fits_image_jw02078)
 #hdul.info()

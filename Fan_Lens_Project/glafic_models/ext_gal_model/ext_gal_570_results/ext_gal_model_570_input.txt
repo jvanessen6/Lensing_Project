@@ -31,12 +31,12 @@ end_setopt
 ## execute commands
 start_command
 
-##readobs_point /Users/jvanessen/Fan_Research/Fan_Lens_Project/glafic_models/dat_source_files/source_3665_3701.dat
-readobs_extend /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_Lens_1_residuals.fits
-##readobs_extend /Users/jvanessen/Fan_Research/extend_masked_image.fits
-readpsf /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/PSF_101_cutout.fits
-readobs /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_500_cutout.fits
-readnoise /Users/jvanessen/Fan_Research/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_500_cutout.fits
+##readobs_point /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/glafic_models/dat_source_files/source_3665_3701.dat
+readobs_extend /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_Lens_1_residuals.fits
+##readobs_extend /Users/jvanessen/Fan_Research.git/extend_masked_image.fits
+readpsf /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/PSF_101_cutout.fits
+readobs /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_SCI_500_cutout.fits
+readnoise /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/F356W_ERR_500_cutout.fits
 optimize
 
 writeimageall
