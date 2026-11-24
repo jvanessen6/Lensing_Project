@@ -34,50 +34,62 @@ Background 1:
     F115W -
         id = 1528
         MAG_AUTO = 27.3553
+        MAG_ERR_AUTO = 0.056102
     F200W -
         id = 2462
         MAG_AUTO = 28.4012
+        MAG_ERR_AUTO = 0.063529
     F356W -
         id = 2227
         MAG_AUTO = 26.8296
-    F115W - F200W = -1.0459
-    F200W - F356W = 1.5716
+        MAG_ERR_AUTO = 0.017492
+    F115W - F200W = -1.0459 ± 0.119631
+    F200W - F356W = 1.5716 ± 0.081021
 
 Background 2:
     F115W -
         id = 2000
         MAG_AUTO = 27.6896
+        MAG_ERR_AUTO = 0.0665
     F200W -
         id = 3276
         MAG_AUTO = 27.7332
+        MAG_ERR_AUTO = 0.042365
     F356W -
         id = 3211
         MAG_AUTO = 26.8796
-    F115W - F200W = -0.0436
-    F200W - F356W = 0.8536
+        MAG_ERR_AUTO = 0.019424
+    F115W - F200W = -0.0436 ± 0.108865
+    F200W - F356W = 0.8536 ± 0.061789
 
 Background 3:
     F115W -
         id = 2219
         MAG_AUTO = 27.7263
+        MAG_ERR_AUTO = 0.071087
     F200W -
         id = 3590
         MAG_AUTO = 27.181
+        MAG_ERR_AUTO = 0.037011
     F356W -
         id = 3665
         MAG_AUTO = 25.7501
-    F115W - F200W = 0.5453
-    F200W - F356W = 1.4309
+        MAG_ERR_AUTO = 0.01514
+    F115W - F200W = 0.5453 ± 0.108098
+    F200W - F356W = 1.4309 ± 0.052151
 
 Background 4:
     F115W -
         id = 2219
         MAG_AUTO = 27.7263
+        MAG_ERR_AUTO = 0.071087
     F200W -
         id = 3625
         MAG_AUTO = 26.69
+        MAG_ERR_AUTO = 0.030113
     F356W -
         id = 3701
         MAG_AUTO = 25.1527
-    F115W - F200W = 1.0363
-    F200W - F356W = 1.5373
+        MAG_ERR_AUTO = 0.010823
+    F115W - F200W = 1.0363 ± 0.1012
+    F200W - F356W = 1.5373 ± 0.040936
