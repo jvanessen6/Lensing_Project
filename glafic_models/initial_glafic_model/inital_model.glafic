@@ -29,7 +29,7 @@ end_setopt
 ## execute commands
 start_command
 
-readobs_point /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/glafic_models/intial_glafic_model/source_3211_3665_3701/source_3211_3665_3701.dat
+readobs_point ../dat_source_files/source_3211_3665_3701.dat
 optimize
 
 quit

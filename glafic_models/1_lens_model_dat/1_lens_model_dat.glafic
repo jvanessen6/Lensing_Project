@@ -28,9 +28,9 @@ end_setopt
 ## execute commands
 start_command
 
-point_flux /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/glafic_models/dat_source_files/source_flux.dat
-readobs_point /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/glafic_models/dat_source_files/source_2227_3211_3665_3701.dat
-readpsf /Users/jvanessen/Fan_Research.git/Fan_Lens_Project/fits_files/cutouts/PSF_101_cutout.fits
+point_flux ../dat_source_files/source_flux.dat
+readobs_point ../dat_source_files/source_2227_3211_3665_3701.dat
+readpsf ../../fits_files/cutouts/PSF_101_cutout.fits
 
 optimize
 findimg 1

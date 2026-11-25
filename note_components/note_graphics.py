@@ -51,7 +51,7 @@ def JWST_photo_plot():
     ax.add_patch(quasar)
     ax.text(1257, 163, "J0218+0007", color="white", fontsize=15, horizontalalignment="center", verticalalignment="center")
     ax.add_patch(lens1)
-    ax.text(316.15, 290.25, "J021846.17+000741.9", color="white", fontsize=15, horizontalalignment="center", verticalalignment="center")
+    ax.text(316.15, 290.25, "Foreground Galaxy", color="white", fontsize=15, horizontalalignment="center", verticalalignment="center")
     ax.add_patch(background1)
     ax.text(470.21, 171.3, "1", color="white", fontsize=15, horizontalalignment="right", verticalalignment="center")
     ax.add_patch(background2)
@@ -98,8 +98,10 @@ def spectral_plot():
     ax.plot(wavelength_data, flux_data, "g")
     ax.set_xlabel("Wavelength (Angstroms)")
     ax.set_ylabel(r"Flux ($10^{-16} {\rm ~erg~s}^{-1}{\rm ~cm}^{-2}{\rm ~Å}^{-1}$)")
+    ax.set_title("J021846.17+000741.9 Spectrum, z=0.273")
     ax.set_xlim(xmin=min(wavelength_data), xmax=(max(wavelength_data)))
     ax.minorticks_on()
+    ax.yaxis.get_offset_text().set_visible(False)
     
 
     ax.text(6370, 1.1e-16, "OIII", fontsize=12, horizontalalignment="center", verticalalignment="bottom")
